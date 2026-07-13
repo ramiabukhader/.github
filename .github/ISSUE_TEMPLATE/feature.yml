@@ -1,0 +1,23 @@
+name: Feature request
+description: Propose a focused improvement tied to a real workflow
+title: "Feature: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow
+      description: What real limitation or user need should be addressed?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the smallest useful solution and alternatives considered.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and validation
+      description: Note compatibility, privacy, security, or testing implications.
